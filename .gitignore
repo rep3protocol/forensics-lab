@@ -1,0 +1,12 @@
+# Generated case output
+cases/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Test fixtures (local only)
+test_evidence/
